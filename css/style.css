@@ -1,0 +1,77 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  width: 86%;
+  margin-left: 7%;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+.logo {
+  color: blue;
+}
+.nav-text a {
+  text-decoration: none;
+  color: rgb(40, 103, 106);
+  margin-left: 10px;
+}
+.nav-text button {
+  border-color: blue;
+  margin-left: 10px;
+  border-radius: 8px;
+}
+.nav-input {
+  border-color: blue;
+  border-radius: 50px;
+  width: 200px;
+  height: 30px;
+  margin-right: 40px;
+}
+.nav-button button {
+  width: 70px;
+  height: 25px;
+  border: 1px solid blue;
+  color: blue;
+  border-radius: 5px;
+}
+.reklama {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+}
+.reklama img {
+  width: 900px;
+  height: 300px;
+  border-radius: 15px;
+}
+.cards {
+  margin-top: 50px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.card {
+  width: 200px;
+  height: 280px;
+  border: 1px solid rgb(149, 140, 140);
+  border-radius: 5px;
+}
+.card img {
+  width: 199px;
+  border-radius: 5px;
+}
+.card button {
+  width: 180px;
+  height: 25px;
+  margin-left: 9.5px;
+  border-radius: 8px;
+  margin-top: 15px;
+  color: blue;
+  border-color: blue;
+}
